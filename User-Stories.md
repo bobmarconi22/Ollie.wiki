@@ -55,31 +55,6 @@
   * The list of my pets on the `/profile` page, under each pet there is a 'Delete' button, when clicking this button:
     * A confirm delete modal opens, when confirming, the pet profile is removed from my account, and a keep button allows me to cancel the deletion.
 
-
-# Addresses
-
-***
-
-## Create Address
-* As a Logged in user, I want to be able to create multiple Addresses, as a pet owner I want to assign a 'Home Address' to each pet on my account
-  * When on the `/profile` page a button to add a new address, on click a modal opens:
-    * When entering the address information, and pressing the create button, the address info is saved and added to my account.
-
-## Render Address
-* As a Logged in user, I want to be able to view my addresses.
-    * When on the `/profile` page a list of saved addresses appears
-
-## Update Address
-  * The list of my addresses on the `/profile` page, under each address there is an 'Update' button, when clicking this button:
-    * A modal identical to the create address modal opens, but it is pre-populated with the existing information for the specified address.
-    * Any changes made to the information is saved to the address when the update button is clicked.
-
-## Delete Address
-* As a logged in user, I want to be able to remove an address from my account.
-  * The list of my addresses on the `/profile` page, under each address there is a 'Delete' button, when clicking this button:
-    * A confirm delete modal opens, when confirming, the address is removed from my account, and a keep button allows me to cancel the deletion.
-
-
 # Reviews
 
 ***
@@ -107,6 +82,31 @@
   * On either `/pets/:id` or `sitters/:id` for sitters that I have placed a review for, a button to delete my review, when clicking this button:
     * A confirm delete modal appears eith 2 options, Delete and Keep. The Keep button cancels the deletion and closes the modal.
     * Pressing thye delete button removes the review from both `/pets/:id` and `sitters/:id`. It also removes the data from the db.
+
+
+# Addresses
+
+***
+
+## Create Address
+* As a Logged in user, I want to be able to create multiple Addresses, as a pet owner I want to assign a 'Home Address' to each pet on my account
+  * When on the `/profile` page a button to add a new address, on click a modal opens:
+    * When entering the address information, and pressing the create button, the address info is saved and added to my account.
+
+## Render Address
+* As a Logged in user, I want to be able to view my addresses.
+    * When on the `/profile` page a list of saved addresses appears
+
+## Update Address
+  * The list of my addresses on the `/profile` page, under each address there is an 'Update' button, when clicking this button:
+    * A modal identical to the create address modal opens, but it is pre-populated with the existing information for the specified address.
+    * Any changes made to the information is saved to the address when the update button is clicked.
+
+## Delete Address
+* As a logged in user, I want to be able to remove an address from my account.
+  * The list of my addresses on the `/profile` page, under each address there is a 'Delete' button, when clicking this button:
+    * A confirm delete modal opens, when confirming, the address is removed from my account, and a keep button allows me to cancel the deletion.
+
 
 # Bookings
 
