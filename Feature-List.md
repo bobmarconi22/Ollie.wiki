@@ -21,6 +21,25 @@ Users should be able to delete their Pets accounts.
 
 ***
 
+# Reviews - CRUD
+Users should be able to view all Reviews of a Sitter.
+
+Users should be able to add an Review to a Sitter that they have used.
+
+Users should be able to edit their Review for a Sitter.
+
+Users should be able to remove their reivews from a Sitter profile.
+
+  Required:
+      - Preview Image
+
+  Accessed through:
+      - BusinessId
+      - UserId
+      - ReviewId (nullable)
+
+***
+
 # Addresses - CRUD
 Users should be able to view all listed Addresses for Drop-Off-Sitting.
 
@@ -49,25 +68,6 @@ Users can view all Bookings that are for their Pets or for them as sitters.
 Users can edit a Bookings details
 
 Users can Delete a Booking.
-
-***
-
-# Reviews - CRUD
-Users should be able to view all Reviews of a Sitter.
-
-Users should be able to add an Review to a Sitter that they have used.
-
-Users should be able to edit their Review for a Sitter.
-
-Users should be able to remove their reivews from a Sitter profile.
-
-  Required:
-      - Preview Image
-
-  Accessed through:
-      - BusinessId
-      - UserId
-      - ReviewId (nullable)
 
 ***
 
